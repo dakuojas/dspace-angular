@@ -3,7 +3,7 @@
   "menu.section.browse_global": "Browse FLAME University Archives",
 
   // DSpace default: "DSpace Angular :: "
-  "repository.title.prefix": "FLAME University Archives",
+  "repository.title.prefix": "FLAME University Archives | ",
 
   "home.top-level-communities.head": "Communities in FLAME University Archives",
   title: "FLAME University Archives",
