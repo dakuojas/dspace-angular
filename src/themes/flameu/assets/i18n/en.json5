@@ -1,0 +1,21 @@
+{
+  // DSpace default: "All of DSpace"
+  "menu.section.browse_global": "Browse FLAME University Archives",
+
+  // DSpace default: "DSpace Angular :: "
+  "repository.title.prefix": "FLAME University Archives",
+
+  "home.top-level-communities.head": "Communities in FLAME University Archives",
+  title: "FLAME University Archives",
+  "repository.title": "FLAME University Archives Repository",
+  "submission.import-external.back-to-my-dspace": "Back to My FLAME University Archives",
+  "search.form.scope.all": "All of FLAME University Archives",
+  "nav.browse.header": "All of FLAME University Archives",
+  "mydspace.title": "My FLAME University Archives",
+  "mydspace.status": "My FLAME University Archives status:",
+  "mydspace.search-form.placeholder": "Search in My FLAME University Archives...",
+  "mydspace.breadcrumbs": "My FLAME University Archives",
+  "logout.form.header": "Log out from FLAME University Archives",
+  "login.form.header": "Please log in to FLAME University Archives",
+  "dso-selector.set-scope.community.button": "Search all of FLAME University Archives",
+}
